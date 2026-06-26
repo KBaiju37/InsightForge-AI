@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Streamlit Cache
+.streamlit/
+
+# Uploaded PDFs
+pdfs/
+
+# FAISS Index
+faiss_index/
+
+# OS Files
+.DS_Store
+Thumbs.db
